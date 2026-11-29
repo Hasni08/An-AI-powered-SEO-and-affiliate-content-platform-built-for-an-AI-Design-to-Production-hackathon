@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+.pytest_cache
+**/__pycache__
+.env
+.env.*
+backend/.env
+backend/.env.*
+tests
+benchmark
+docs
+
+.nltk_data

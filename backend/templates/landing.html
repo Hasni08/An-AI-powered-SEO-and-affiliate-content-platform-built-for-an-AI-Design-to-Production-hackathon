@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}SEO + affiliate content engine{% endblock %}
+{% block main_class %}landing{% endblock %}
+{% block content %}
+<section class="hero-layout">
+  <div class="hero">
+    <p class="eyebrow">A little inspiration. A lot of possibility.</p>
+    <h1>Good ideas deserve<br>a <em>great article.</em></h1>
+    <p class="lede">Turn your next idea into researched, thoughtful content. Your AI writing team handles the details. You shape the story and decide when it goes live.</p>
+    <div class="cta">
+      {% if me %}<a class="btn" href="/app/generator">Write your next article ↗</a>
+      {% else %}<a class="btn" href="/signup">Start writing for free ↗</a> <a class="btn ghost" href="#how-it-works">See how it works</a>{% endif %}
+    </div>
+    <p class="muted small">Research. Write. Refine. Publish when you’re ready.</p>
+  </div>
+  <aside class="hero-preview" aria-label="An example of the writing process">
+    <div class="preview-top"><span class="eyebrow">Inside your writing studio</span><span class="tag">Illustration</span></div>
+    <p class="sample-prompt">“An article about hiking gear for beginners”</p>
+    <div class="sample-paper">
+      <p class="eyebrow">From idea to first draft</p>
+      <h2>A better start to<br>your next adventure.</h2>
+      <p>Helpful advice. A clear point of view.<br>Content your readers can use.</p>
+      <div class="sample-lines" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+    <p class="preview-caption">Your voice. Your final say. Every time.</p>
+  </aside>
+</section>
+
+<section id="how-it-works" class="pipeline" aria-label="How it works">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Find your angle</strong><span>Discover topics your audience is looking for and plan a helpful article.</span></li>
+    <li><strong>Make a first draft</strong><span>Turn your idea into a complete article that fits your audience and tone.</span></li>
+    <li><strong>Check the details</strong><span>Review factual claims, add relevant affiliate links, and improve readability and SEO.</span></li>
+    <li><strong>Make it yours</strong><span>Read the draft, ask for changes, and publish only when you’re happy with it.</span></li>
+    <li><strong>Keep improving</strong><span>See how your articles perform and discover opportunities to refresh your content.</span></li>
+  </ol>
+</section>
+
+<section class="features">
+  <div class="card"><h3>Safe by design</h3><p>Prompt-injection and off-topic filters, web pages fenced as untrusted data, a per-request and daily spending cap, and per-user data isolation.</p></div>
+  <div class="card"><h3>Honest numbers</h3><p>Keyword scores are labelled estimates. Every claim the fact checker can't support is softened or removed before you see it.</p></div>
+  <div class="card"><h3>Remembers you</h3><p>Tell it your niche, audience and tone once. It never stores passwords, keys or contact details.</p></div>
+</section>
+
+<section class="pricing" aria-label="Pricing">
+  <h2>Pricing</h2>
+  <div class="plans">
+    <div class="card plan"><h3>Starter</h3><p class="price">Free</p><ul><li>3 articles / month</li><li>Keyword research</li><li>Tracked links on your RankForge blog</li></ul></div>
+    <div class="card plan featured"><h3>Pro</h3><p class="price">$29<span>/month</span></p><ul><li>40 articles / month</li><li>Optimizer rewrites and retargets</li><li>Rank + click tracking</li></ul></div>
+    <div class="card plan"><h3>Agency</h3><p class="price">$99<span>/month</span></p><ul><li>200 articles / month</li><li>Multiple sites</li><li>Priority support</li></ul></div>
+  </div>
+  <p class="muted small">Plus our revenue share on affiliate programs we bring you. Illustrative pricing for the hackathon pitch.</p>
+</section>
+{% endblock %}
