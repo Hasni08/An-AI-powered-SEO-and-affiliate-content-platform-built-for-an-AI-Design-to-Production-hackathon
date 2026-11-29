@@ -3,9 +3,14 @@
 An AI-powered SEO and affiliate content platform built for the FAST AI-4016 Design to Production
 hackathon (Track 4, group 06). RankForge researches keywords, writes and checks articles, adds affiliate links, and publishes only after human approval. It then recommends whether to rewrite, retarget, or leave an article unchanged based on its performance.
 
-**Live website:** [rank-forge-xi.vercel.app](https://rank-forge-xi.vercel.app)
+**Live website:** [rank-forge-agentic.vercel.app/login](https://rank-forge-agentic.vercel.app/login)
 
-**Agent API:** `https://rank-forge-xi.vercel.app` · `POST /chat` · `GET /health`
+**Agent API:** `https://rank-forge-agentic.vercel.app` · `POST /chat` · `GET /health`
+
+> **Heads-up:** the demo runs on a hackathon Claude API key with a **$2 spending cap**. By the time you read
+> this, that key has most likely expired or run out. Browsing, signup/login, and saved articles still work, but
+> AI actions (article generation, chat, rewriting, optimization) may fail or behave differently than described
+> below. To run the agent yourself, supply your own `ANTHROPIC_API_KEY` — see [Run locally](#run-locally).
 
 ![RankForge demo](docs/rankforge-demo.gif)
 
@@ -90,7 +95,10 @@ user isolation. The database connection bypasses RLS, so customer isolation reli
 
 ## Safety and model budget
 
-The model is **`claude-haiku-5-5`**. The supplied API key has a **$2 total spend limit**; keep it in environment
+The model is **`claude-haiku-5-5`**. The supplied API key is hackathon credit with a **$2 total spend limit**, and
+it has likely expired by now (see the heads-up at the top). With an expired or rejected key the website still
+serves pages and saved articles, but AI runs return an error instead of an article; an entirely unset
+`ANTHROPIC_API_KEY` prevents the app from starting, so always configure one. Keep keys in environment
 variables, never in the repository or prompts.
 
 - Off-topic and obvious injection requests are refused before a model call; the supervisor handles further checks.
